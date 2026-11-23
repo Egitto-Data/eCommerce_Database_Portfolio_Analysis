@@ -91,7 +91,7 @@ The database contains the following core tables:
 
 ## ⚙️ Project Structure
 
-- **/Scripts** → SQL scripts for traffic source analysis, bid optimization, trend analysis, product sales, repeat behavior, channel portfolio optimization, and seasonality.   
+- **/sql** → SQL scripts for traffic source analysis, bid optimization, trend analysis, product sales, repeat behavior, channel portfolio optimization, and seasonality.   
 - **README.md** → Project overview and dataset reference.  
 
 ---
@@ -111,7 +111,7 @@ This structure mirrors real-world eCommerce databases, making it an excellent fo
 1. Download the dataset from Kaggle: [Maven Fuzzy Factory Database](https://www.kaggle.com/datasets/mohammedgalex/maven-fuzzy-factory-database).  
 2. Import the database into your SQL environment (MySQL, PostgreSQL, or SQL Server).  
 3. Explore the schema using `DESCRIBE` or `INFORMATION_SCHEMA` queries.  
-4. Run queries from the `/Scripts` folder to practice traffic source analysis, bid optimization, trend analysis, product sales, repeat behavior, channel portfolio optimization, and seasonality insights.  
+4. Run queries from the `/sql` folder to practice traffic source analysis, bid optimization, trend analysis, product sales, repeat behavior, channel portfolio optimization, and seasonality insights.  
 
 ---
 
